@@ -1,253 +1,127 @@
+
 # Hi there 👋, I'm Rakesh Singh
 
-<p align="center">
-  <a href="https://github.com/RakeshSingh12/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack%20Software%20Engineer;React.js%20%7C%20Next.js%20%7C%20TypeScript;Java%20%7C%20Node.js%20%7C%20Express.js;CI%2FCD%20Pipelines%20%7C%20Docker%20%7C%20AWS;Always%20learning%20new%20technologies&font=Fira%20Code&center=true&width=500&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" /></a>
-</p>
+### Technical Lead | Senior Software Engineer | React.js | TypeScript | JavaScript | Java | CI/CD
 
-<p align="center">
-  <em>Building scalable, high-performance web & mobile applications with modern JavaScript technologies.</em>
-</p>
+<img src="https://readme-typing-svg.demolab.com/?lines=Technical+Lead;React.js+%7C+TypeScript+Developer;JavaScript+%7C+Java+Developer;Building+Scalable+Enterprise+Applications;CI%2FCD+%7C+Docker+%7C+GitHub+Actions&font=Fira+Code&center=true&width=700&height=45&color=F75C7E&vCenter=true&pause=1000&size=22" />
+
+Building scalable, maintainable web and mobile applications with modern software engineering practices.
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Software Engineer** building scalable, high-performance web and mobile applications.
+I'm a **Technical Lead and Software Engineer** focused on building scalable enterprise applications and modern web solutions.
 
-I specialize in developing modern, responsive, and user-friendly applications using **React.js**, **TypeScript**, **JavaScript**, **Next.js**, **Vue.js**, and **Node.js**.
+My primary expertise includes **React.js, TypeScript, JavaScript, Next.js, and frontend architecture**, along with backend development using **Node.js, Express.js, and Java**.
 
-I have experience delivering enterprise solutions in the information technology and services industry, with a strong focus on performance optimization, reusable component architecture, clean code, and exceptional user experience.
+I enjoy solving complex engineering problems, developing reusable components, optimizing application performance, and delivering high-quality software.
 
-- 💼 Professional Software Engineer
-- 🌱 Passionate about Learning New Technologies
-- ⚛️ Frontend & Full-Stack Development
-- 🚀 Enterprise Web Application Development
-- 📱 Mobile Application Development
-- 🤝 Open Source Enthusiast
-
----
-
-# 💻 Tech Stack
-
-## 🎨 Frontend
-
-- React.js
-- Next.js
-- Vue.js
-- JavaScript (ES6+)
-- TypeScript
-- Java
-- Java Spring boot
-- HTML5
-- CSS3
-- SCSS
-- Bootstrap
-- Flexbox
-- CSS Grid
-- Redux
-- Redux Toolkit
-- Redux Saga
-- Redux Thunk
-- React Hooks
-- Responsive Design
+- 💼 Technical Lead / Software Engineer
+- ⚛️ Frontend Development & Architecture
+- 🚀 Enterprise Application Development
+- 🔌 REST API Integration & Backend Development
+- 📱 Web & Mobile Application Development
+- 🔄 CI/CD & Application Deployment
+- 🤝 Agile / Scrum Collaboration
 
 ---
 
-## ⚙️ Backend
+## 💻 Technical Skills
 
-- Node.js
-- Express.js
-- REST APIs
-- Socket.IO
+### 🎨 Frontend Development
+- React.js, Next.js, Vue.js
+- JavaScript (ES6+), TypeScript
+- Redux, Redux Toolkit, React Hooks
+- HTML5, CSS3, SCSS
+- Bootstrap, Material UI
+- Responsive Web Design
 
----
+### ⚙️ Backend Development
+- Node.js, Express.js
+- Java, Spring Boot
+- REST APIs, Socket.IO
 
-## 📱 Mobile Development
-
+### 📱 Mobile Development
 - React Native
-- Kotlin
-- Java
-- XML
-- Retrofit
-- AsyncStorage
-- Socket.io
-- MVP Architecture
-- MVVM Architecture
+- Android, Java, Kotlin
+- Firebase, AsyncStorage
+- Retrofit, XML
 
----
+### 🗄️ Databases
+- MySQL, MongoDB, SQL
 
-## 🗄️ Databases
-
-- SQL
-- MongoDB
-
----
-
-## 🛠️ Build & Development Tools
-
-- Webpack
-- Babel
-- NPM
-- Yarn
-- ESLint
-- Husky
-- Git
-- GitHub
-- GitHub Actions
-- Jenkins
-- Bamboo
-- Docker
-- Kubernetes
-
----
-
-## 📊 DevOps & Monitoring
-
-- SonarQube
-- Datadog
-- ServiceNow
-- Jira
-- Confluence
-- Google Analytics
-
----
-
-# 🔥 What I Do
-
-- ✅ Develop responsive, mobile-first web applications
-- ✅ Build reusable and maintainable React components
-- ✅ Design clean and intuitive user interfaces
-- ✅ Integrate REST APIs and third-party services
-- ✅ Optimize application performance and loading speed
-- ✅ Translate UI/UX designs into production-ready code
-- ✅ Debug, troubleshoot, and improve application quality
-- ✅ Collaborate effectively within Agile/Scrum teams
-
----
-
-# 🧠 Technical Expertise
-
-- JavaScript & TypeScript
-- Java
-- React.js & React Hooks
-- Next.js
-- Vue.js
-- Redux Ecosystem
-- Server-Side Rendering (SSR)
-- RESTful APIs
-- Responsive Web Design
-- Performance Optimization
-- State Management
-- Component-Based Architecture
-- Git Version Control
+### 🛠️ DevOps & Tools
+- Git, GitHub
+- GitHub Actions, Jenkins, Bamboo
+- Docker, Kubernetes
 - CI/CD Pipelines
-- Frontend Best Practices
+- SonarQube, Datadog
+- ServiceNow, Jira, Confluence
+- Postman, ESLint
 
 ---
 
-# 🚀 Professional Highlights
+## 🚀 Featured Projects
 
-- 💼 Experienced in developing enterprise-grade software solutions
-- 🌐 Developed enterprise-grade web applications
-- ⚛️ Built scalable React.js applications from scratch
-- 📱 Experience in Android and React Native development
-- 🔄 Integrated REST APIs with frontend applications
-- 📦 Created reusable component libraries
-- ⚡ Improved application performance and user experience
-- 👨‍💻 Built **15+ mini and major projects**
-- 🤝 Worked in Agile/Scrum development teams
-- 🔍 Experience with production support and monitoring
+### 1. DevPath Learning
+An interactive developer learning and roadmap platform.
 
----
+- Built using React.js, TypeScript, and Vite.
+- Modular and reusable component architecture.
+- Interactive learning roadmaps and progress tracking.
+- Responsive user interface.
 
-# 🌱 Currently Learning
+🔗 [View Repository](https://github.com/RakeshSingh12/devpath-learning)
 
-I'm continuously improving my skills in:
+### 2. DevTinder Web
+A full-stack web application demonstrating modern frontend development and API integration.
 
-- ☁️ AWS Cloud
-- 🏗️ System Design
-- 🔗 Microservices
-- 🤖 AI-Assisted Development
-- ⚡ Performance Optimization
+- React-based frontend.
+- Reusable components and application architecture.
+- API integration and application workflows.
+
+🔗 [View Repository](https://github.com/RakeshSingh12/devTinder-web)
 
 ---
 
-# 📈 Projects
+## 🏢 Professional Experience
 
-- 🚀 Built **15+ mini and major projects** using React.js and modern web technologies.
-- 🏢 Developed enterprise-grade frontend applications for large-scale business solutions.
-- 📱 Created responsive web and mobile applications with a strong focus on performance, scalability, and user experience.
-- ⚛️ Designed reusable React components and frontend libraries.
-- 🔌 Integrated REST APIs and third-party services.
-- 📊 Developed modern dashboards and admin panels.
-
----
-
-# 💡 Core Competencies
-
-- Frontend Development
-- Full-Stack Development
-- Responsive Web Design
-- Component-Based Architecture
-- State Management
-- REST API Integration
-- Performance Optimization
-- Clean Code Principles
-- UI/UX Implementation
-- Agile Methodologies
-- Git Version Control
-- CI/CD Pipelines
+- Developing and maintaining enterprise-grade web applications.
+- Building reusable and responsive React.js components.
+- Integrating frontend applications with backend APIs.
+- Working with Java and Node.js-based services.
+- Improving application performance and code quality.
+- Supporting CI/CD pipelines and production deployments.
+- Collaborating with cross-functional teams in Agile environments.
 
 ---
 
-# 🎯 Career Objective
+## 🎯 Currently Learning & Exploring
 
-To build scalable, high-quality software solutions while continuously learning modern technologies, contributing to impactful products, and collaborating with talented teams to solve real-world challenges.
-
----
-
-# 🤝 Let's Connect
-
-I'm always interested in collaborating on exciting projects, contributing to open source, and discussing new technologies.
-
-Feel free to connect, collaborate, or discuss technology!
+- Advanced React.js & TypeScript
+- Frontend Architecture & System Design
+- Microservices Architecture
+- AWS Cloud Technologies
+- AI-Assisted Development
+- DevOps & CI/CD Automation
 
 ---
 
-### 📫 Connect with Me
+## 📊 GitHub Statistics
 
-- 💼 LinkedIn: https://linkedin.com/in/rakesh-singh-142a8aaa
-- 💻 GitHub: https://github.com/RakeshSingh12
-- 📧 Email: rakeshaug2022@gmail.com
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RakeshSingh12&show_icons=true&theme=github_dark&hide_border=true)
 
----
-
-
-
-# 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=RakeshSingh12&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RakeshSingh12&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
-# 👀 Profile Views
+## 🤝 Let's Connect
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RakeshSingh12&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
-</p>
+- 💼 **LinkedIn:** [Rakesh Singh](https://linkedin.com/in/rakesh-singh-142a8aaa)
+- 💻 **GitHub:** [RakeshSingh12](https://github.com/RakeshSingh12)
+- 📧 **Email:** [rakeshaug2022@gmail.com](mailto:rakeshaug2022@gmail.com)
 
 ---
 
-
-## ⭐ Thanks for Visiting!
-
-If you like my work, consider giving a ⭐ to my repositories.
-
-Happy Coding! 🚀
-
-
+⭐ Always interested in building impactful products, solving engineering challenges, and learning new technologies.
